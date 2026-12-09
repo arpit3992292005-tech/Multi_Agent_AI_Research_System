@@ -5,8 +5,7 @@ An autonomous, multi-agent AI research assistant powered by **ChatGroq** and **S
 ---
 
 ## System Architecture
-
-![ResearchMind Architecture](assets/architecture.png)
+<img width="3736" height="5837" alt="diagram" src="https://github.com/user-attachments/assets/f7bf33d9-a8ae-4c97-80fa-53c3ab15ef2d" />
 
 ### How It Works
 1. **User Entrypoints (`app.py` / `pipeline.py`):** Accepts a research topic through an interactive Streamlit web interface or a command-line execution pipeline.
